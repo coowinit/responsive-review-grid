@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>评论卡片页</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <symbol id="star-outline" viewBox="0 0 18 18">
+      <path fill="none" stroke="currentColor" d="M9 2.13l1.903 3.855.116.236.26.038 4.255.618-3.079 3.001-.188.184.044.259.727 4.237-3.805-2L9 12.434l-.233.122-3.805 2.001.727-4.237.044-.26-.188-.183-3.079-3.001 4.255-.618.26-.038.116-.236L9 2.13z"></path>
+    </symbol>
+    <symbol id="star-filled" viewBox="0 0 18 18">
+      <path fill="currentColor" d="M9 1l2.35 4.76 5.26.77-3.8 3.7.9 5.24L9 13l-4.7 2.47.9-5.23-3.8-3.71 5.25-.77L9 1z"></path>
+    </symbol>
+  </svg>
+
+  <main class="page">
+    <div class="container">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">评论展示示例</p>
+          <h1 class="hero-title">用户评价与品牌回复</h1>
+          <p class="hero-subtitle">这一版已改为中文界面、标准日期格式，以及本地自动渲染评分星标。桌面端多列展示，手机端自动切换为单列。</p>
+        </div>
+      </header>
+
+      <section class="overview panel">
+        <div class="overview-main">
+          <div class="score-block">
+            <div class="score-value">4.6</div>
+            <div class="stars" data-rating="4.6" data-label="综合评分 4.6 分（满分 5 分）"></div>
+            <p class="muted">基于 1,248 条真实评价整理</p>
+          </div>
+
+          <div class="rating-breakdown" aria-label="评分分布">
+            <div class="bar-row"><span class="bar-label">5星</span><div class="bar-track"><span class="bar-fill" style="width: 72%"></span></div><span class="bar-value">72%</span></div>
+            <div class="bar-row"><span class="bar-label">4星</span><div class="bar-track"><span class="bar-fill" style="width: 16%"></span></div><span class="bar-value">16%</span></div>
+            <div class="bar-row"><span class="bar-label">3星</span><div class="bar-track"><span class="bar-fill" style="width: 6%"></span></div><span class="bar-value">6%</span></div>
+            <div class="bar-row"><span class="bar-label">2星</span><div class="bar-track"><span class="bar-fill" style="width: 3%"></span></div><span class="bar-value">3%</span></div>
+            <div class="bar-row"><span class="bar-label">1星</span><div class="bar-track"><span class="bar-fill" style="width: 3%"></span></div><span class="bar-value">3%</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="toolbar panel" aria-label="评论筛选区">
+        <div class="toolbar-grid">
+          <label class="field field-search"><span class="sr-only">搜索评论</span><input type="text" placeholder="搜索评论关键词" /></label>
+          <label class="field"><span class="sr-only">按评分筛选</span><select><option>全部星级</option><option>5 星</option><option>4 星</option><option>3 星</option><option>2 星</option><option>1 星</option></select></label>
+          <label class="field"><span class="sr-only">排序方式</span><select><option>按最新排序</option><option>按最早排序</option><option>按评分高到低</option><option>按评分低到高</option></select></label>
+          <button class="btn" type="button">筛选</button>
+        </div>
+      </section>
+
+      <section class="review-grid-section" aria-label="评论列表">
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-head">
+              <div class="stars" data-rating="5" data-label="5 星评价"></div>
+              <time class="date" datetime="2025-04-29">2025-04-29</time>
+            </div>
+            <h2 class="review-title">整体体验流畅，首页信息密度适中，开户流程说明清楚，适合第一次接触这类产品的用户快速上手。</h2>
+            <p class="review-author">来自：海边散步的人</p>
+            <div class="reply-box">
+              <p class="reply-text">感谢你的认可。我们会继续优化新用户引导、页面层级与操作提示，让整体使用过程更顺畅。</p>
+              <div class="brand-row">
+                <img class="brand-logo" src="./assets/icons/brand-logo.svg" alt="品牌图标" />
+                <div>
+                  <div class="brand-name">品牌官方 <span class="brand-badge">官方回复</span></div>
+                  <div class="brand-date">2025-04-29</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="stars" data-rating="2" data-label="2 星评价"></div>
+              <time class="date" datetime="2025-04-26">2025-04-26</time>
+            </div>
+            <h2 class="review-title">筛选入口有点多，第一次进入页面时不太容易理解各个功能之间的区别，希望关键按钮可以更突出一些。</h2>
+            <p class="review-author">来自：夜色微凉</p>
+            <div class="reply-placeholder">暂无官方回复</div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="stars" data-rating="3.5" data-label="3.5 星评价"></div>
+              <time class="date" datetime="2025-04-24">2025-04-24</time>
+            </div>
+            <h2 class="review-title">卡片布局比较整齐，阅读节奏不错，不过在信息较多时，回复区与正文区的区分还可以再明显一点。</h2>
+            <p class="review-author">来自：晨光与键盘</p>
+            <div class="reply-box">
+              <p class="reply-text">收到建议。我们已经在评估通过背景层次、标题样式和留白方式，让正文与回复信息的边界更清晰。</p>
+              <div class="brand-row">
+                <img class="brand-logo" src="./assets/icons/brand-logo.svg" alt="品牌图标" />
+                <div>
+                  <div class="brand-name">品牌官方 <span class="brand-badge">官方回复</span></div>
+                  <div class="brand-date">2025-04-25</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="stars" data-rating="4" data-label="4 星评价"></div>
+              <time class="date" datetime="2025-04-22">2025-04-22</time>
+            </div>
+            <h2 class="review-title">手机端改成单列之后阅读舒服很多，卡片间距也比较合适。后续如果支持一键展开长评论，会更完整。</h2>
+            <p class="review-author">来自：午后气泡水</p>
+            <div class="reply-box">
+              <p class="reply-text">谢谢反馈。移动端单列就是这版优化的重点之一，后续会继续补充长内容展开与收起的交互能力。</p>
+              <div class="brand-row">
+                <img class="brand-logo" src="./assets/icons/brand-logo.svg" alt="品牌图标" />
+                <div>
+                  <div class="brand-name">品牌官方 <span class="brand-badge">官方回复</span></div>
+                  <div class="brand-date">2025-04-23</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="stars" data-rating="4.7" data-label="4.7 星评价"></div>
+              <time class="date" datetime="2025-04-20">2025-04-20</time>
+            </div>
+            <h2 class="review-title">视觉风格干净，评分、作者、回复三层信息一眼能看懂。作为示例页，用来展示评论系统已经很完整了。</h2>
+            <p class="review-author">来自：晚风路过</p>
+            <div class="reply-box">
+              <p class="reply-text">非常感谢。我们会继续保持简洁风格，同时增强数据接入后的可扩展性，让页面既好看也方便维护。</p>
+              <div class="brand-row">
+                <img class="brand-logo" src="./assets/icons/brand-logo.svg" alt="品牌图标" />
+                <div>
+                  <div class="brand-name">品牌官方 <span class="brand-badge">官方回复</span></div>
+                  <div class="brand-date">2025-04-21</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="stars" data-rating="5" data-label="5 星评价"></div>
+              <time class="date" datetime="2025-04-18">2025-04-18</time>
+            </div>
+            <h2 class="review-title">日期格式统一成完整年月日以后，列表看起来更专业，也更适合后台数据直接接入和后续做排序筛选。</h2>
+            <p class="review-author">来自：山间来信</p>
+            <div class="reply-box">
+              <p class="reply-text">这个点很关键。统一日期格式后，不仅更利于阅读，也便于后续接入真实接口和前端排序逻辑。</p>
+              <div class="brand-row">
+                <img class="brand-logo" src="./assets/icons/brand-logo.svg" alt="品牌图标" />
+                <div>
+                  <div class="brand-name">品牌官方 <span class="brand-badge">官方回复</span></div>
+                  <div class="brand-date">2025-04-19</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="stars" data-rating="3" data-label="3 星评价"></div>
+              <time class="date" datetime="2025-04-16">2025-04-16</time>
+            </div>
+            <h2 class="review-title">当前版本适合做静态展示，如果后面要接真实数据，建议把卡片内容和筛选条件统一改成配置驱动，会更省维护成本。</h2>
+            <p class="review-author">来自：像素整理员</p>
+            <div class="reply-placeholder">暂无官方回复</div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="stars" data-rating="4.6" data-label="4.6 星评价"></div>
+              <time class="date" datetime="2025-04-14">2025-04-14</time>
+            </div>
+            <h2 class="review-title">整体结构已经比较成熟，顶部概览、筛选区和评论网格分层清楚。再补一个分页或加载更多状态，就更接近正式产品页面了。</h2>
+            <p class="review-author">来自：界面观察站</p>
+            <div class="reply-box">
+              <p class="reply-text">感谢建议。分页、懒加载和数据驱动渲染，正是这套页面下一阶段最适合继续完善的方向。</p>
+              <div class="brand-row">
+                <img class="brand-logo" src="./assets/icons/brand-logo.svg" alt="品牌图标" />
+                <div>
+                  <div class="brand-name">品牌官方 <span class="brand-badge">官方回复</span></div>
+                  <div class="brand-date">2025-04-15</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="load-more"><button class="btn" type="button">加载更多</button></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
